@@ -317,7 +317,7 @@ With an **entrepreneurial builder mindset**, I focus on high-impact solutions fo
 
 ---
 
-### 💬 Multi-Turn AI Chatbot • Context-Aware Conversational Engine
+### 💬 All Language AI Chatbot • Context-Aware Conversational Engine
 > **LLM dialogue system implementing stateful sliding-window context management and persistent session memory.**
 
 <table>

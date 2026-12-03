@@ -111,19 +111,21 @@
         font-weight: 900;
         font-size: 52px;
         fill: url(#neonGrad);
-        letter-spacing: 0.18em;
+        letter-spacing: 0.22em;
         opacity: 0;
         animation: letterReveal 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
       }
 
-      .l-1 { animation-delay: 0.15s; }
-      .l-2 { animation-delay: 0.27s; }
-      .l-3 { animation-delay: 0.39s; }
-      .l-4 { animation-delay: 0.51s; }
-      .l-5 { animation-delay: 0.63s; }
-      .l-6 { animation-delay: 0.75s; }
-      .l-7 { animation-delay: 0.87s; }
-      .l-8 { animation-delay: 0.99s; }
+      .l-1 { animation-delay: 0.12s; }
+      .l-2 { animation-delay: 0.22s; }
+      .l-3 { animation-delay: 0.32s; }
+      .l-4 { animation-delay: 0.42s; }
+      .l-5 { animation-delay: 0.52s; }
+      .l-6 { animation-delay: 0.62s; }
+      .l-7 { animation-delay: 0.72s; }
+      .l-8 { animation-delay: 0.82s; }
+      .l-space { animation-delay: 0.88s; }
+      .l-9 { animation-delay: 0.94s; }
 
       .subtitle {
         font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
@@ -202,23 +204,14 @@
     <text x="465" y="50" text-anchor="middle" class="tagline-text">BUILD • LEARN • INNOVATE</text>
   </g>
 
-  <!-- Letter-by-Letter Animated Name: SANJUSRI -->
-  <g transform="translate(460, 126)" text-anchor="middle" filter="url(#softGlow)">
-    <text y="0">
-      <tspan class="letter l-1" dx="-158">S</tspan>
-      <tspan class="letter l-2" dx="14">A</tspan>
-      <tspan class="letter l-3" dx="14">N</tspan>
-      <tspan class="letter l-4" dx="14">J</tspan>
-      <tspan class="letter l-5" dx="14">U</tspan>
-      <tspan class="letter l-6" dx="14">S</tspan>
-      <tspan class="letter l-7" dx="14">R</tspan>
-      <tspan class="letter l-8" dx="14">I</tspan>
-    </text>
+  <!-- Letter-by-Letter Animated Name: SANJUSRI V -->
+  <g transform="translate(460, 126)" filter="url(#softGlow)">
+    <text x="0" y="0" text-anchor="middle"><tspan class="letter l-1">S</tspan><tspan class="letter l-2">A</tspan><tspan class="letter l-3">N</tspan><tspan class="letter l-4">J</tspan><tspan class="letter l-5">U</tspan><tspan class="letter l-6">S</tspan><tspan class="letter l-7">R</tspan><tspan class="letter l-8">I</tspan><tspan class="letter l-space">&#160;</tspan><tspan class="letter l-9">V</tspan></text>
   </g>
 
   <!-- Subtle Accent Underline / Beam -->
   <g transform="translate(460, 146)">
-    <line x1="-160" y1="0" x2="160" y2="0" stroke="url(#neonGrad)" stroke-width="1.8" stroke-linecap="round" opacity="0.85" filter="url(#glow)" />
+    <line x1="-210" y1="0" x2="210" y2="0" stroke="url(#neonGrad)" stroke-width="1.8" stroke-linecap="round" opacity="0.85" filter="url(#glow)" />
     <circle cx="0" cy="0" r="3" fill="#00F0FF" filter="url(#glow)" />
   </g>
 

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="100%" height="260" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="caBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090E" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#07090E" />
+    </linearGradient>
+    <linearGradient id="caBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="caLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <style>
+      .ca-head { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; fill: #E2E8F0; }
+      .ca-tag { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; }
+      .ca-title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 13px; font-weight: 700; fill: #F8FAFC; }
+      .ca-sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 10.5px; fill: #94A3B8; }
+      .ca-pill { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 9.5px; font-weight: 600; fill: #CBD5E1; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="256" rx="14" fill="url(#caBg)" stroke="url(#caBorder)" stroke-width="1.4" />
+
+  <!-- Header -->
+  <text x="460" y="30" text-anchor="middle" class="ca-head">END-TO-END INTELLIGENT SYSTEMS ARCHITECTURE</text>
+  <line x1="250" y1="40" x2="670" y2="40" stroke="url(#caLine)" stroke-width="1.2" opacity="0.6" />
+
+  <!-- Connector Arrows -->
+  <g stroke="#38BDF8" stroke-width="1.8" fill="none" opacity="0.7">
+    <line x1="224" y1="138" x2="246" y2="138" />
+    <polygon points="246,133 254,138 246,143" fill="#38BDF8" stroke="none" />
+    <line x1="448" y1="138" x2="470" y2="138" />
+    <polygon points="470,133 478,138 470,143" fill="#818CF8" stroke="none" />
+    <line x1="672" y1="138" x2="694" y2="138" />
+    <polygon points="694,133 702,138 694,143" fill="#C084FC" stroke="none" />
+  </g>
+
+  <!-- Layer 1: Multimodal & Edge Inputs -->
+  <g transform="translate(26, 62)">
+    <rect width="196" height="156" rx="10" fill="#0D1424" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="14" y="22" class="ca-tag" fill="#00F0FF">01 • INPUTS &amp; EDGE</text>
+    <text x="14" y="42" class="ca-title">Multimodal Capture</text>
+    <rect x="12" y="56" width="172" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="70" class="ca-pill">Speech, Audio &amp; Video Streams</text>
+    <rect x="12" y="82" width="172" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="96" class="ca-pill">Webcam Vision &amp; Label OCR</text>
+    <rect x="12" y="108" width="172" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="122" class="ca-pill">ESP32 Sensors (Temp, Weight)</text>
+    <text x="14" y="146" class="ca-sub">Real-world telemetry &amp; media</text>
+  </g>
+
+  <!-- Layer 2: AI & ML Inference -->
+  <g transform="translate(254, 62)">
+    <rect width="194" height="156" rx="10" fill="#0D1424" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="14" y="22" class="ca-tag" fill="#38BDF8">02 • AI &amp; ML CORE</text>
+    <text x="14" y="42" class="ca-title">Inference &amp; Reasoning</text>
+    <rect x="12" y="56" width="170" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="70" class="ca-pill">Whisper ASR &amp; NLP Grammars</text>
+    <rect x="12" y="82" width="170" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="96" class="ca-pill">OpenCV, MediaPipe &amp; Tesseract</text>
+    <rect x="12" y="108" width="170" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="122" class="ca-pill">Gemini LLMs, TF &amp; Scikit-Learn</text>
+    <text x="14" y="146" class="ca-sub">Vision, speech &amp; neural pipelines</text>
+  </g>
+
+  <!-- Layer 3: Backend & Data -->
+  <g transform="translate(478, 62)">
+    <rect width="194" height="156" rx="10" fill="#0D1424" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="14" y="22" class="ca-tag" fill="#818CF8">03 • BACKEND &amp; DATA</text>
+    <text x="14" y="42" class="ca-title">APIs &amp; Persistence</text>
+    <rect x="12" y="56" width="170" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="70" class="ca-pill">FastAPI, Uvicorn &amp; SSE Streams</text>
+    <rect x="12" y="82" width="170" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="96" class="ca-pill">Node.js, Express.js &amp; JWT Auth</text>
+    <rect x="12" y="108" width="170" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="122" class="ca-pill">MongoDB, SQLite &amp; Firestore</text>
+    <text x="14" y="146" class="ca-sub">Low-latency services &amp; schemas</text>
+  </g>
+
+  <!-- Layer 4: Delivery & UX -->
+  <g transform="translate(702, 62)">
+    <rect width="192" height="156" rx="10" fill="#0D1424" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="14" y="22" class="ca-tag" fill="#C084FC">04 • INTERACTIVE UX</text>
+    <text x="14" y="42" class="ca-title">Client Applications</text>
+    <rect x="12" y="56" width="168" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="70" class="ca-pill">React, TypeScript &amp; Tailwind</text>
+    <rect x="12" y="82" width="168" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="96" class="ca-pill">Three.js WebGL &amp; 3D Avatars</text>
+    <rect x="12" y="108" width="168" height="20" rx="5" fill="#131E33" />
+    <text x="20" y="122" class="ca-pill">Flutter Cross-Platform Mobile</text>
+    <text x="14" y="146" class="ca-sub">Accessible, real-time interfaces</text>
+  </g>
+
+  <!-- Footer strip -->
+  <text x="460" y="242" text-anchor="middle" class="ca-sub">Verified across SignAura, Alina Smart Fridge, SafePilot AI, Multi-Turn Chatbot, HireVia &amp; Learning Navigator</text>
+</svg>

@@ -60,10 +60,10 @@
 
   <!-- Center Content -->
   <g transform="translate(460, 36)" text-anchor="middle" filter="url(#techGlow)">
-    <text class="tech-title">⚡ TECHNICAL ARCHITECTURE &amp; TOOLKIT</text>
+    <text class="tech-title">TECHNICAL SKILLS MATRIX</text>
   </g>
   <g transform="translate(460, 58)" text-anchor="middle">
-    <text class="tech-sub">LANGUAGES • AI &amp; VISION • FULL STACK • IOT &amp; CLOUD</text>
+    <text class="tech-sub">LANGUAGES • AI &amp; VISION • FULL STACK • DATABASES • CLOUD</text>
   </g>
 
   <!-- Corner cyber ticks -->

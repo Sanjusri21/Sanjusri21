@@ -60,10 +60,10 @@
 
   <!-- Center Content -->
   <g transform="translate(460, 36)" text-anchor="middle" filter="url(#projGlow)">
-    <text class="proj-title">🚀 FEATURED INTELLIGENT SYSTEMS</text>
+    <text class="proj-title">FEATURED INTELLIGENT SYSTEMS</text>
   </g>
   <g transform="translate(460, 58)" text-anchor="middle">
-    <text class="proj-sub">END-TO-END AI PIPELINES • REAL-WORLD PROBLEM SOLVING</text>
+    <text class="proj-sub">IMPLEMENTATIONS • PROTOTYPES • RESEARCH &amp; CONCEPTS</text>
   </g>
 
   <!-- Corner cyber ticks -->

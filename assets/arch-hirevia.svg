@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 175" width="100%" height="175" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="hvBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090E" />
+      <stop offset="100%" stop-color="#11162B" />
+    </linearGradient>
+    <style>
+      .st { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.12em; fill: #61DAFB; }
+      .sb { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 10px; font-weight: 700; fill: #E2E8F0; }
+      .ss { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 9.5px; fill: #94A3B8; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="817" height="172" rx="12" fill="url(#hvBg)" stroke="#61DAFB" stroke-opacity="0.35" stroke-width="1.2" />
+  <text x="20" y="26" class="st">HIREVIA • FULL STACK MERN RECRUITMENT ARCHITECTURE</text>
+  <text x="800" y="26" text-anchor="end" class="ss">Frontend + Backend Repositories</text>
+
+  <g transform="translate(20, 46)">
+    <rect width="176" height="84" rx="8" fill="#0F172A" stroke="#61DAFB" stroke-opacity="0.5" />
+    <text x="88" y="24" text-anchor="middle" class="sb">1. React 19 + Vite Client</text>
+    <text x="88" y="42" text-anchor="middle" class="ss">React Router v7</text>
+    <text x="88" y="56" text-anchor="middle" class="ss">Job Search &amp; Skill Filters</text>
+    <text x="88" y="70" text-anchor="middle" class="ss">Axios + Toast Feedback</text>
+  </g>
+  <path d="M198 88 L216 88" stroke="#61DAFB" stroke-width="1.8" />
+  <polygon points="216,84 223,88 216,92" fill="#61DAFB" />
+
+  <g transform="translate(224, 46)">
+    <rect width="176" height="84" rx="8" fill="#0F172A" stroke="#FFCA28" stroke-opacity="0.5" />
+    <text x="88" y="24" text-anchor="middle" class="sb">2. Auth &amp; Security</text>
+    <text x="88" y="42" text-anchor="middle" class="ss">Firebase Authentication</text>
+    <text x="88" y="56" text-anchor="middle" class="ss">Candidate / Recruiter Flow</text>
+    <text x="88" y="70" text-anchor="middle" class="ss">CORS &amp; Payload Validation</text>
+  </g>
+  <path d="M402 88 L420 88" stroke="#38BDF8" stroke-width="1.8" />
+  <polygon points="420,84 427,88 420,92" fill="#38BDF8" />
+
+  <g transform="translate(428, 46)">
+    <rect width="176" height="84" rx="8" fill="#0F172A" stroke="#339933" stroke-opacity="0.55" />
+    <text x="88" y="24" text-anchor="middle" class="sb">3. Express 5 REST API</text>
+    <text x="88" y="42" text-anchor="middle" class="ss">Node.js ESM Server</text>
+    <text x="88" y="56" text-anchor="middle" class="ss">/jobs &amp; /applications</text>
+    <text x="88" y="70" text-anchor="middle" class="ss">Static Company Logos</text>
+  </g>
+  <path d="M606 88 L624 88" stroke="#47A248" stroke-width="1.8" />
+  <polygon points="624,84 631,88 624,92" fill="#47A248" />
+
+  <g transform="translate(632, 46)">
+    <rect width="168" height="84" rx="8" fill="#0F172A" stroke="#47A248" stroke-opacity="0.55" />
+    <text x="84" y="24" text-anchor="middle" class="sb">4. MongoDB + Mongoose</text>
+    <text x="84" y="42" text-anchor="middle" class="ss">Job Schema Indexing</text>
+    <text x="84" y="56" text-anchor="middle" class="ss">Application ObjectId Refs</text>
+    <text x="84" y="70" text-anchor="middle" class="ss">Salary, Skills &amp; Deadlines</text>
+  </g>
+
+  <text x="20" y="154" class="ss">Stack: React 19 • Vite • React Router • Firebase • Node.js • Express 5 • MongoDB • Mongoose • Axios</text>
+</svg>

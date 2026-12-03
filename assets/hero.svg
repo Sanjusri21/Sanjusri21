@@ -203,7 +203,7 @@
   </g>
 
   <!-- Letter-by-Letter Animated Name: SANJUSRI -->
-  <g transform="translate(660, 126)" text-anchor="middle" filter="url(#softGlow)">
+  <g transform="translate(460, 126)" text-anchor="middle" filter="url(#softGlow)">
     <text y="0">
       <tspan class="letter l-1" dx="-158">S</tspan>
       <tspan class="letter l-2" dx="14">A</tspan>
@@ -213,8 +213,6 @@
       <tspan class="letter l-6" dx="14">S</tspan>
       <tspan class="letter l-7" dx="14">R</tspan>
       <tspan class="letter l-8" dx="14">I</tspan>
-      <tspan class="letter l-8" dx="14">.</tspan>
-      <tspan class="letter l-8" dx="14">V</tspan>
     </text>
   </g>
 
@@ -224,25 +222,25 @@
     <circle cx="0" cy="0" r="3" fill="#00F0FF" filter="url(#glow)" />
   </g>
 
-  <!-- Subtitle: AI ENGINEER • FULL STACK DEVELOPER -->
+  <!-- Subtitle: AI & DATA SCIENCE • FULL STACK ENGINEERING -->
   <g transform="translate(460, 185)" text-anchor="middle">
     <text class="subtitle">
-      <tspan fill="#E2E8F0">AI ENGINEER</tspan>
+      <tspan fill="#E2E8F0">AI &amp; DATA SCIENCE</tspan>
       <tspan fill="#00F0FF" font-weight="900" dx="8"> • </tspan>
-      <tspan fill="#E2E8F0" dx="8">FULL STACK DEVELOPER</tspan>
+      <tspan fill="#E2E8F0" dx="8">FULL STACK ENGINEERING</tspan>
     </text>
   </g>
 
   <!-- Status / Focus Indicator Footer inside banner -->
-  <g transform="translate(460, 226)" text-anchor="middle" opacity="0.85">
-    <text font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12" fill="#64748B" letter-spacing="0.12em">
-      <tspan fill="#38BDF8">⬡</tspan> Intelligent Systems
-      <tspan fill="#64748B"> │ </tspan>
-      <tspan fill="#818CF8">⬡</tspan> Computer Vision &amp; NLP
-      <tspan fill="#64748B"> │ </tspan>
-      <tspan fill="#C084FC">⬡</tspan> LLM Architectures
-      <tspan fill="#64748B"> │ </tspan>
-      <tspan fill="#34D399">⬡</tspan> IoT &amp; Robotics
+  <g transform="translate(460, 226)" text-anchor="middle" opacity="0.88">
+    <text font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12" fill="#94A3B8" letter-spacing="0.10em">
+      <tspan fill="#00F0FF">◆</tspan> AI &amp; Machine Learning
+      <tspan fill="#475569"> │ </tspan>
+      <tspan fill="#38BDF8">◆</tspan> Deep Learning &amp; Vision
+      <tspan fill="#475569"> │ </tspan>
+      <tspan fill="#818CF8">◆</tspan> Python &amp; Full Stack
+      <tspan fill="#475569"> │ </tspan>
+      <tspan fill="#34D399">◆</tspan> Intelligent Automation
     </text>
   </g>
 

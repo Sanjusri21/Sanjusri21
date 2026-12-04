@@ -41,6 +41,7 @@ const expectedFiles = [
   path.join('assets', 'arch-traumax.svg'),
   path.join('assets', 'arch-aarive.svg'),
   path.join('docs', 'repository-audit.md'),
+  path.join('docs', 'resume.md'),
 ];
 
 for (const file of expectedFiles) {

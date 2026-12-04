@@ -25,6 +25,9 @@
   <a href="https://github.com/Sanjusri21?tab=repositories">
     <img src="https://img.shields.io/github/stars/Sanjusri21?style=for-the-badge&logo=apachespark&color=00f0ff&labelColor=0d1117&label=TOTAL+STARS" alt="Total GitHub Stars" />
   </a>
+  <a href="./docs/resume.md">
+    <img src="https://img.shields.io/badge/RESUME-VIEW%20CV-38BDF8?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View Resume" />
+  </a>
 </p>
 
 <!-- Primary Navigation Bar -->
@@ -44,7 +47,9 @@
 
 > *"Engineering end-to-end intelligent systems that connect AI models, reliable backend services, and real-world human workflows."*
 
-I am an **Artificial Intelligence & Data Science undergraduate (3rd Year B.Tech)** focused on building practical, full-lifecycle software and AI applications. Rather than keeping models isolated in notebooks, I connect **machine learning, deep learning, and computer vision** directly to **Python/FastAPI and Node.js backends**, **edge hardware**, and **responsive React or Flutter interfaces**.
+I am a **Pre-Final Year B.Tech. Artificial Intelligence & Data Science student** at **KIT – Kalaignar Karunanidhi Institute of Technology, Coimbatore** *(2024 – 2028 | CGPA: 8.40/10)* focused on building full-stack, mobile, and AI-powered applications. Rather than keeping models isolated in notebooks, I connect **machine learning, deep learning, and computer vision** directly to **Python/FastAPI and Node.js backends**, **edge hardware**, and **responsive React or Flutter interfaces**.
+
+> **Core Coursework:** Data Structures & Algorithms • DBMS • Operating Systems • Computer Networks • Machine Learning • Artificial Intelligence
 
 **Core Engineering Interests:**
 - **Artificial Intelligence & Machine Learning** — Predictive modeling, neural networks, and LLM orchestration with stateful memory.
@@ -68,11 +73,52 @@ I am an **Artificial Intelligence & Data Science undergraduate (3rd Year B.Tech)
       <ul>
         <li><b>Safety &amp; Triage Systems:</b> 3D driver-monitoring simulations (<b>SafePilot AI</b>) and early triage telemetry APIs (<b>TraumaX AI</b>).</li>
         <li><b>Context-Window Engineering:</b> Token-budgeted summarization, persistent fact extraction, and real-time search grounding.</li>
-        <li><b>Autonomous Companions (Aarive):</b> Designing personal memory-graph and human-in-the-loop agentic workflows.</li>
+        <li><b>Autonomous Companions (AARIV):</b> Designing personal memory-graph and human-in-the-loop agentic workflows.</li>
       </ul>
     </td>
   </tr>
 </table>
+
+---
+
+## Experience & Credentials
+
+### Internships
+- **Web Developer Intern — OneYes Infotech Solutions, Chennai** *(March 2026)*
+  - Built a full-stack web application using the **MERN Stack** with a scalable architecture; developed and integrated **RESTful APIs** with **MongoDB** using **Git/GitHub** workflows.
+- **Mobile App Development Using Flutter — Excelerate** *(June 2026)*
+  - Developed the **Learning Navigator** Flutter platform with **Firebase Authentication** and **Cloud Firestore**, implementing responsive UI, learning paths, event registration, and progress tracking.
+- **Virtual Data Science with Python Apprentice Intern — Yuvaintern** *(August 2026)*
+  - Completed Python-based data analysis and machine learning tasks and applied modeling exercises.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Achievements &amp; Competitive Programming</h4>
+      <ul>
+        <li><b>Competitive Coding:</b> Solved <b>300+ problems on CodeChef</b> (1-star) and <b>100+ problems on LeetCode</b> (max rating <b>1,471</b>).</li>
+        <li><b>Vidhya Incubation Centre:</b> Selected for the <b>Multimodal Sign Language Platform (SignAura)</b> innovation project.</li>
+        <li><b>Smart India Hackathon (SIH) 2026:</b> Selected in the Internal SIH 2026 institutional-level round.</li>
+        <li><b>IFET 24-Hour Hackathon:</b> Participated and earned the <b>OneYes Infotech Solutions</b> web development internship.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Certifications</h4>
+      <ul>
+        <li><b>Data Visualization with Python</b> — Coursera <i>(2025)</i></li>
+        <li><b>Artificial Intelligence Essentials</b> — Coursera <i>(2025)</i></li>
+        <li><b>Data Fundamentals</b> — IBM <i>(2026)</i></li>
+        <li><b>Introduction to Data Science</b> — Cisco <i>(2026)</i></li>
+        <li><b>Introduction to MongoDB</b> — Simplilearn <i>(2026)</i></li>
+        <li><b>Cybersecurity</b> — Tech Mahindra Foundation <i>(2026)</i></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="./docs/resume.md"><b>Read Full Structured Resume →</b></a>
+</p>
 
 ---
 
@@ -111,6 +157,7 @@ Across my projects, I follow a modular four-layer architecture so AI capabilitie
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
 </p>
 
@@ -164,6 +211,7 @@ Across my projects, I follow a modular four-layer architecture so AI capabilitie
 ### Databases
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/Firebase%20Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Firestore" />
@@ -292,7 +340,7 @@ Across my projects, I follow a modular four-layer architecture so AI capabilitie
 
 ---
 
-### 6. Learning Navigator • Guided Career Roadmap Mobile App
+### 6. Learning Navigator • Guided Career Roadmap Mobile App *(Internship Project)*
 ![Status](https://img.shields.io/badge/Status-Implemented%20System-02569B?style=flat-square)
 ![Domain](https://img.shields.io/badge/Domain-Flutter%20Mobile%20%26%20Cloud-1E293B?style=flat-square)
 
@@ -325,7 +373,7 @@ Across my projects, I follow a modular four-layer architecture so AI capabilitie
 
 ---
 
-### 8. Aarive • Personal AI Companion Architecture
+### 8. AARIV (Aarive) • Personal AI Companion Architecture
 ![Status](https://img.shields.io/badge/Status-Future%20Concept-A78BFA?style=flat-square)
 ![Domain](https://img.shields.io/badge/Domain-Agentic%20Memory%20%26%20Automation-1E293B?style=flat-square)
 
@@ -345,6 +393,7 @@ Across my projects, I follow a modular four-layer architecture so AI capabilitie
 | **DOGFOOD** (`Hackathon-Management-Fair-Judging-Platform`) | Implemented System | Attack-resistant hackathon management & statistical judge-normalization platform | TypeScript, React 19, Vite, Python, Docker | [Repo](https://github.com/Sanjusri21/Hackathon-Management-Fair-Judging-Platform) • [Live App](https://hackathon-management-fair-judging-p.vercel.app) |
 | **NovaLink** (`NovaLink-projectmanagement`) | Implemented System | AI-powered student startup & hackathon project management platform | TypeScript, React 18, FastAPI, MongoDB, Gemini | [Repo](https://github.com/Sanjusri21/NovaLink-projectmanagement) |
 | **AssetTwin AI** (`AssetTwin-AI`) | Interactive Prototype | Multi-equipment 3D digital twin & predictive maintenance simulation | JavaScript, Python, FastAPI, 3D Web UI | [Repo](https://github.com/Sanjusri21/AssetTwin-AI) |
+| **H₂Safe** *(Group Project)* | Hardware + ML Prototype | Sensor & camera color-analysis system with ML regression triggering wearable alerts | Sensors, Color Analysis, ML Regression | *Academic Group Project* |
 | **AI_COE** (`AI_COE`) | Coursework / Labs | Hands-on Jupyter implementations of ANN, CNN, and Transformer architectures | Python, Jupyter, NumPy, Pandas, Matplotlib | [Repo](https://github.com/Sanjusri21/AI_COE) |
 
 ---
@@ -408,12 +457,17 @@ I am actively seeking **AI Engineering internships, Machine Learning / Computer 
   <a href="mailto:kit28.24bad140@gmail.com">
     <img src="https://img.shields.io/badge/Email-kit28.24bad140%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: kit28.24bad140@gmail.com" />
   </a>
+  &nbsp;
+  <a href="./docs/resume.md">
+    <img src="https://img.shields.io/badge/Resume-View%20Full%20CV-00F0FF?style=for-the-badge&logo=readthedocs&logoColor=black" alt="View Full Resume" />
+  </a>
 </div>
 
 <p align="center">
   <b>GitHub:</b> <a href="https://github.com/Sanjusri21">github.com/Sanjusri21</a> &nbsp;|&nbsp;
   <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/sanjusri-v">linkedin.com/in/sanjusri-v</a> &nbsp;|&nbsp;
-  <b>Email:</b> <a href="mailto:kit28.24bad140@gmail.com">kit28.24bad140@gmail.com</a>
+  <b>Email:</b> <a href="mailto:kit28.24bad140@gmail.com">kit28.24bad140@gmail.com</a> &nbsp;|&nbsp;
+  <b>Resume:</b> <a href="./docs/resume.md">docs/resume.md</a>
 </p>
 
 <br/>

@@ -73,7 +73,7 @@ I am a **Pre-Final Year B.Tech. Artificial Intelligence & Data Science student**
       <ul>
         <li><b>Safety &amp; Triage Systems:</b> 3D driver-monitoring simulations (<b>SafePilot AI</b>) and early triage telemetry APIs (<b>TraumaX AI</b>).</li>
         <li><b>Context-Window Engineering:</b> Token-budgeted summarization, persistent fact extraction, and real-time search grounding.</li>
-        <li><b>Autonomous Companions (AARIV):</b> Designing personal memory-graph and human-in-the-loop agentic workflows.</li>
+        <li><b>Autonomous Companions (Aarive):</b> Designing personal memory, permission-based automation, and an expressive companion robot vision.</li>
       </ul>
     </td>
   </tr>
@@ -373,16 +373,22 @@ Across my projects, I follow a modular four-layer architecture so AI capabilitie
 
 ---
 
-### 8. AARIV (Aarive) • Personal AI Companion Architecture
+### 8. Aarive • Your Personal AI Companion
 ![Status](https://img.shields.io/badge/Status-Future%20Concept-A78BFA?style=flat-square)
-![Domain](https://img.shields.io/badge/Domain-Agentic%20Memory%20%26%20Automation-1E293B?style=flat-square)
+![Domain](https://img.shields.io/badge/Domain-Personal%20AI%2C%20Memory%20%26%20Robotics%20Vision-1E293B?style=flat-square)
 
 <img src="./assets/arch-aarive.svg" alt="Aarive Personal AI Companion Concept Architecture" width="100%" />
 
-- **Problem Solved:** Addressing fragmented personal assistants that forget user context across sessions or act without transparent human control.
-- **Concept Overview:** Architectural blueprint for a privacy-conscious personal AI companion combining episodic/semantic memory graphs, goal decomposition, and adaptive study/productivity reminders. *(Currently in the concept and architecture design phase — no public repository yet).*
-- **Planned Stack:** `Python`, `FastAPI`, `Multi-Agent Tool Orchestration`, `Hybrid Memory Store`, `Voice & Proactive UI`.
-- **Planned Capabilities:** Persistent preference recall, structured daily planning with human-in-the-loop approvals, and modular tool integrations.
+> *"To create a trusted AI companion that understands, assists, learns, and grows alongside its user — making everyday life smarter, simpler, and more connected."*
+
+- **Problem Solved:** Moving beyond conventional stateless chatbots to help users manage daily activities, learn new skills, stay productive, and maintain healthy routines without losing control over personal data.
+- **Concept Overview:** An intelligent, personalized AI companion acting as a friend, tutor, personal manager, and creative partner across voice and text—with a long-term vision of extending into the physical world as a tiny, expressive AI companion robot. *(Currently in the concept and development stage — no public repository yet).*
+- **Planned Stack:** `Python`, `FastAPI`, `React.js`, `Google Gemini / LLMs`, `NLP & Long-Term Memory`, `Voice & Hardware Robotics Interface`.
+- **Planned Capabilities:**
+  - Conversational voice and text assistance that remembers user-approved preferences.
+  - Task organization, email summarization, reminder management, and focused study session support.
+  - Permission-based connected-app automation keeping users in full control of their information and decisions.
+  - Future physical embodiment via a compact, expressive companion robot.
 
 ---
 

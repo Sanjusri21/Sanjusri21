@@ -11,46 +11,46 @@
     </style>
   </defs>
   <rect x="1.5" y="1.5" width="817" height="172" rx="12" fill="url(#aaBg)" stroke="#A78BFA" stroke-opacity="0.38" stroke-dasharray="6,4" stroke-width="1.2" />
-  <text x="20" y="26" class="st">AARIVE • PERSONAL AI COMPANION CONCEPT ARCHITECTURE</text>
-  <text x="800" y="26" text-anchor="end" class="ss">Future Concept • Planned System Design</text>
+  <text x="20" y="26" class="st">AARIVE • YOUR PERSONAL AI COMPANION ARCHITECTURE</text>
+  <text x="800" y="26" text-anchor="end" class="ss">Future Concept • Software + Expressive Robot Vision</text>
 
   <g transform="translate(20, 46)">
     <rect width="176" height="84" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.45" stroke-dasharray="4,3" />
-    <text x="88" y="24" text-anchor="middle" class="sb">1. Context &amp; Voice Layer</text>
-    <text x="88" y="42" text-anchor="middle" class="ss">Natural Conversational UX</text>
-    <text x="88" y="56" text-anchor="middle" class="ss">Daily Routine Signals</text>
-    <text x="88" y="70" text-anchor="middle" class="ss">Preference Capture</text>
+    <text x="88" y="24" text-anchor="middle" class="sb">1. Voice &amp; Text UX</text>
+    <text x="88" y="42" text-anchor="middle" class="ss">Friend, Tutor &amp; Partner</text>
+    <text x="88" y="56" text-anchor="middle" class="ss">Study &amp; Routine Support</text>
+    <text x="88" y="70" text-anchor="middle" class="ss">Multimodal Interaction</text>
   </g>
   <path d="M198 88 L216 88" stroke="#A78BFA" stroke-width="1.8" stroke-dasharray="3,2" />
   <polygon points="216,84 223,88 216,92" fill="#A78BFA" />
 
   <g transform="translate(224, 46)">
     <rect width="176" height="84" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45" stroke-dasharray="4,3" />
-    <text x="88" y="24" text-anchor="middle" class="sb">2. Personal Memory Graph</text>
-    <text x="88" y="42" text-anchor="middle" class="ss">Episodic Turn History</text>
-    <text x="88" y="56" text-anchor="middle" class="ss">Semantic Recall Buffer</text>
-    <text x="88" y="70" text-anchor="middle" class="ss">Privacy-First Local Scope</text>
+    <text x="88" y="24" text-anchor="middle" class="sb">2. Personal Memory</text>
+    <text x="88" y="42" text-anchor="middle" class="ss">User-Approved Preferences</text>
+    <text x="88" y="56" text-anchor="middle" class="ss">Long-Term Context Recall</text>
+    <text x="88" y="70" text-anchor="middle" class="ss">User Data Control</text>
   </g>
   <path d="M402 88 L420 88" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="3,2" />
   <polygon points="420,84 427,88 420,92" fill="#818CF8" />
 
   <g transform="translate(428, 46)">
     <rect width="176" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-dasharray="4,3" />
-    <text x="88" y="24" text-anchor="middle" class="sb">3. Agentic Task Planner</text>
-    <text x="88" y="42" text-anchor="middle" class="ss">Goal Decomposition</text>
-    <text x="88" y="56" text-anchor="middle" class="ss">Tool-Use Orchestration</text>
-    <text x="88" y="70" text-anchor="middle" class="ss">Adaptive Reminders</text>
+    <text x="88" y="24" text-anchor="middle" class="sb">3. Smart Automation</text>
+    <text x="88" y="42" text-anchor="middle" class="ss">Tasks &amp; Reminders</text>
+    <text x="88" y="56" text-anchor="middle" class="ss">Email Summarization</text>
+    <text x="88" y="70" text-anchor="middle" class="ss">Permissioned App Access</text>
   </g>
   <path d="M606 88 L624 88" stroke="#00F0FF" stroke-width="1.8" stroke-dasharray="3,2" />
   <polygon points="624,84 631,88 624,92" fill="#00F0FF" />
 
   <g transform="translate(632, 46)">
     <rect width="168" height="84" rx="8" fill="#0F172A" stroke="#00F0FF" stroke-opacity="0.45" stroke-dasharray="4,3" />
-    <text x="84" y="24" text-anchor="middle" class="sb">4. Companion Interface</text>
-    <text x="84" y="42" text-anchor="middle" class="ss">Proactive Nudges</text>
-    <text x="84" y="56" text-anchor="middle" class="ss">Study &amp; Productivity Sync</text>
-    <text x="84" y="70" text-anchor="middle" class="ss">Human-in-the-Loop Control</text>
+    <text x="84" y="24" text-anchor="middle" class="sb">4. Physical Vision</text>
+    <text x="84" y="42" text-anchor="middle" class="ss">Tiny Companion Robot</text>
+    <text x="84" y="56" text-anchor="middle" class="ss">Expressive Interaction</text>
+    <text x="84" y="70" text-anchor="middle" class="ss">Everyday Life Presence</text>
   </g>
 
-  <text x="20" y="154" class="ss">Status: Future Concept • Designed around persistent LLM memory, agentic workflows &amp; intelligent automation</text>
+  <text x="20" y="154" class="ss">Planned Stack: Python • FastAPI • React.js • Gemini / LLMs • NLP Personal Memory • Automation &amp; Robotics Vision</text>
 </svg>

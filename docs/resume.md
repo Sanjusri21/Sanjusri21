@@ -45,8 +45,8 @@
   Developed a real-time 3D driver monitoring and safety simulation system using live perception and risk modeling.
 - **H₂Safe** `[Group Project]` | *Sensors, Color Analysis, ML Regression, Wearable Alerts*  
   Built a sensor and camera color-analysis system with ML regression that triggers wearable alerts.
-- **AARIV – Personal AI Companion** `[Concept]` | *Python, NLP, Gemini API, LLMs, FastAPI, React.js*  
-  Designing an AI companion with long-term memory for context-aware, personalized assistance.
+- **Aarive (AARIV) – Personal AI Companion** `[Concept]` | *Python, NLP, Gemini API, LLMs, FastAPI, React.js*  
+  Designing an intelligent AI companion with user-approved memory, task/email/study automation, and a long-term expressive companion robot vision.
 
 ---
 
